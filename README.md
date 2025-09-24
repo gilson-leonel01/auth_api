@@ -1,6 +1,3 @@
----
-
-````
 # 🛡️ Authentication API
 
 ![Java](https://img.shields.io/badge/Java-OpenJDK-%23ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
